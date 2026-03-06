@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>SOLOLA</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+margin:0;
+}
+
+h1{
+background:#111;
+color:white;
+padding:15px;
+margin:0;
+}
+
+button{
+padding:15px;
+margin:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+iframe{
+width:100%;
+height:90vh;
+border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>SOLOLA</h1>
+
+<p>Choisir un site</p>
+
+<button onclick="ouvrir()">Ouvrir</button>
+
+<iframe id="site"></iframe>
+
+<script>
+
+function ouvrir(){
+document.getElementById("site").src="https://www.oha.to";
+}
+
+</script>
+
+</body>
+
+</html>
